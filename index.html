@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunora Cafe</title>
+    <link rel="icon" type="image/png" href="Images/Favicon/Favicon.jpg">
+
+    <!-- CSS -->
+     <link rel="stylesheet" href="Style/Style.css">
+
+    <!-- Google Fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap">
+
+    <!-- Font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <!-- ======== NAVBAR ======== -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    Lunora <span>Cafe</span>
+                </div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <a href="#" class="cart-btn"><i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span></a>
+            </nav>
+        </div>
+    </header>
+    <!-- ======== Hero ======== -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="small-title">Premium Coffee Experience</span>
+
+                <h1>Crafted With Passion,<br>Served With Love.</h1>
+
+                <p>
+                    Discover handcrafted coffee made from the finest beans
+                    and enjoy every sip in a warm and elegant atmosphere.
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <img src="Images/hero/coffee.png" alt="Coffee">
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn">Explore Menu</a>
+                <a href="#about" class="outline-btn">Our Story</a>
+            </div>
+        </div>
+    </section>
+    <!-- ======== Categories ======== -->
+     <section class="categories">
+        <div class="container">
+            <h2>Browse Our Menu</h2>
+
+            <div class="category-wrapper">
+
+                <div class="category-card">
+                    <i class="fa-solid fa-mug-hot"></i>
+                    <h3>Hot Coffee</h3>
+                </div>
+
+                <div class="category-card">
+                    <i class="fa-solid fa-glass-water"></i>
+                    <h3>Cold Drinks</h3>
+                </div>
+
+                <div class="category-card">
+                    <i class="fa-solid fa-cake-candles"></i>
+                    <h3>Desserts</h3>
+                </div>
+
+                <div class="category-card">
+                    <i class="fa-solid fa-cookie"></i>
+                    <h3>Bakery</h3>
+                </div>
+            </div>
+        </div>
+     </section>
+    <!-- ======== Featured Menu ======== -->
+     <section class="menu" id="menu">
+        <div class="container">
+            <h2>Popular Menu</h2>
+            <div class="menu-wrapper">
+                <!-- Menu Card 1 -->
+                 <div class="menu-card" data-name = "Cappuccino" data-price = "5.90" data-rating="4.9" data-image = "Images/menu/cappuccino.jpg" data-description = "Fresh espresso with creamy milk foam">
+                    <img src="Images/menu/cappuccino.jpg" alt="Cappuccino">
+
+                    <div class="menu-info">
+                        <h3>Cappuccino</h3>
+
+                        <div class="rating">
+                            <div class="stars">
+                                <div class="stars-empty">★★★★★</div>
+                                <div class="stars-fill">★★★★★</div>
+                            </div>
+
+                            <span class="rating-number"></span>
+                        </div>
+
+                        <p>Fresh espresso with creamy milk foam.</p>
+
+                        <div class="price-row">
+                            <span class="price">$5.90</span>
+
+                            <button class="order-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Menu Card 2 -->
+                 <div class="menu-card" data-name = "Coffee Latte" data-price = "6.50" data-rating="4.6" data-image = "Images/menu/latte.jpg" data-description = "Smooth espresso blended with steamed milk .">
+                    <img src="Images/menu/latte.jpg" alt="Latte" height="200">
+
+                    <div class="menu-info">
+                        <h3>Coffee Latte</h3>
+
+                        <div class="rating">
+                            <div class="stars">
+                                <div class="stars-empty">★★★★★</div>
+                                <div class="stars-fill">★★★★★</div>
+                            </div>
+
+                            <span class="rating-number"></span>
+                        </div>
+
+                        <p>Smooth espresso blended with steamed milk .</p>
+
+                        <div class="price-row">
+                            <span class="price">$6.50</span>
+
+                            <button class="order-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Menu Card 3 -->
+                 <div class="menu-card" data-name = "Mocha" data-price = "6.90" data-rating="4.2" data-image = "Images/menu/mocha.jpg" data-description = "Chocolate, espresso and steamed milk .">
+                    <img src="Images/menu/mocha.jpg" alt="Mocha">
+
+                    <div class="menu-info">
+                        <h3>Mocha</h3>
+
+                        <div class="rating">
+                            <div class="stars">
+                                <div class="stars-empty">★★★★★</div>
+                                <div class="stars-fill">★★★★★</div>
+                            </div>
+
+                            <span class="rating-number"></span>
+                        </div>
+
+                        <p>Chocolate, espresso and steamed milk .</p>
+
+                        <div class="price-row">
+                            <span class="price">$6.90</span>
+
+                            <button class="order-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Menu Card 4 -->
+                 <div class="menu-card" data-name = "Espresso" data-price = "4.20" data-rating="4.8" data-image = "Images/menu/espresso.jpg" data-description = "A rich and bold espresso with a smooth crema .">
+                    <img src="Images/menu/espresso.jpg" alt="Espresso">
+
+                    <div class="menu-info">
+                        <h3>Espresso</h3>
+
+                        <div class="rating">
+                            <div class="stars">
+                                <div class="stars-empty">★★★★★</div>
+                                <div class="stars-fill">★★★★★</div>
+                            </div>
+
+                            <span class="rating-number"></span>
+                        </div>
+
+                        <p>A rich and bold espresso with a smooth crema .</p>
+
+                        <div class="price-row">
+                            <span class="price">$4.20</span>
+
+                            <button class="order-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Menu Card 5 -->
+                 <div class="menu-card" data-name = "Butter Croissant" data-price = "3.80" data-rating="4.5" data-image = "Images/menu/croissant.jpg" data-description = "Freshly Baked buttery croissant width a crispy crust .">
+                    <img src="Images/menu/croissant.jpg" alt="Croissant">
+
+                    <div class="menu-info">
+                        <h3>Butter Croissant</h3>
+
+                        <div class="rating">
+                            <div class="stars">
+                                <div class="stars-empty">★★★★★</div>
+                                <div class="stars-fill">★★★★★</div>
+                            </div>
+
+                            <span class="rating-number"></span>
+                        </div>
+
+                        <p>Freshly Baked buttery croissant with a crispy crust .</p>
+
+                        <div class="price-row">
+                            <span class="price">$3.80</span>
+
+                            <button class="order-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+                <!-- Menu Card 6 -->
+                 <div class="menu-card" data-name = "Cheesecake" data-price = "6.80" data-rating="4.7" data-image = "Images/menu/cheesecake.jpg" data-description = "Creamy chessecake with fresh berries and biscuit base .">
+                    <img src="Images/menu/cheesecake.jpg" alt="Cheesecake">
+
+                    <div class="menu-info">
+                        <h3>Cheesecake</h3>
+
+                        <div class="rating">
+                            <div class="stars">
+                                <div class="stars-empty">★★★★★</div>
+                                <div class="stars-fill">★★★★★</div>
+                            </div>
+
+                            <span class="rating-number"></span>
+                        </div>
+
+                        <p>Creamy cheesecake with fresh berries and biscuit base .</p>
+
+                        <div class="price-row">
+                            <span class="price">$6.80</span>
+
+                            <button class="order-btn">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </div>
+     </section>
+    <!-- ======== ABOUT ======== -->
+     <section class="about" id="about">
+        <div class="container about-content">
+            <div class="about-image">
+                <img src="Images/about/about.png" alt="About">
+            </div>
+            <div class="about-text">
+                <h2>About Lunora</h2>
+
+                <p>At Lunora Cafe, every cup is crafted with passion . We carefully select premium coffee beans to create a memorable experience for every customer .</p>
+
+                <a href="#about" class="btn">Read More</a>
+            </div>
+        </div>
+     </section>
+    <!-- ======== QR ======== -->
+     <section class="qr-section">
+        <div class="container">
+            <h2>Scan Our Digital Menu</h2>
+
+            <p>Simply scan the QR code with your phone .</p>
+
+            <img src="Images/QR Code/QR Code.png" alt="QR Code" class="qr-image">
+        </div>
+     </section>
+    <!-- ======== CONTACT ======== -->
+     <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+
+            <div class="contact-box">
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <p>Downtown Street, Coffee City</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+
+                    <p>+1 234 567 890</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <p>hello@lunoracafe.com</p>
+                </div>
+            </div>
+        </div>
+     </section>
+    <!-- ======== FOOTER ======== -->
+     <footer>
+        <div class="container">
+            <p>© 2026 Lunora Cafe . All Rights Reserved .</p>
+
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+     </footer>
+    <!-- Cart Sidebar -->
+     <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+
+            <button id="close-cart">✕</button>
+        </div>
+
+        <div id="cart-items">
+
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="cart-total-row">
+                <span>Subtotal</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+
+            <button id="checkout-btn" class="checkout-btn">
+                Confirm & Pay
+            </button>
+
+        </div>
+     </div>
+    <!-- Overlay -->
+     <div class="overlay"></div>
+    <!-- Toast -->
+     <div class="toast">
+        Product Added Successfully
+     </div>
+    <!-- Product Modal -->
+     <div class="product-modal">
+        <div class="modal-box">
+            <button class="close-modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <img id="modal-image" src="" alt="Product">
+
+            <h2 id="modal-title">Cappuccino</h2>
+
+            <p id="modal-description">
+                Product Description
+            </p>
+
+            <h3 id="modal-price">
+                $5.90
+            </h3>
+
+            <button id="add-cart-btn" class="btn">
+                Add To Cart
+            </button>
+        </div>
+     </div>
+    <script src="JS/Script.js"></script>
+</body>
+</html>
